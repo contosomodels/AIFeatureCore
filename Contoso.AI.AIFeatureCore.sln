@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36915.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Contoso.AI.AIFeatureCore", "Contoso.AI.AIFeatureCore\Contoso.AI.AIFeatureCore.csproj", "{9F52496F-D9E5-5503-0606-9FBE5B18C3A6}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{9F52496F-D9E5-5503-0606-9FBE5B18C3A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9F52496F-D9E5-5503-0606-9FBE5B18C3A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9F52496F-D9E5-5503-0606-9FBE5B18C3A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9F52496F-D9E5-5503-0606-9FBE5B18C3A6}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {073208F2-C4FF-4962-86A1-A716912D6FA0}
+	EndGlobalSection
+EndGlobal
